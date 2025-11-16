@@ -1,0 +1,6 @@
+@LastITI_HostAddress = http://localhost:5116
+
+GET {{LastITI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
